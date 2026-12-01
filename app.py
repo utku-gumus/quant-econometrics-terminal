@@ -51,6 +51,8 @@ model_seç = st.sidebar.radio("MODEL TÜRÜNÜ SEÇİNİZ " , ["LOGİT","PROBİT
 cokus_esigi = st.sidebar.slider("ÇÖKÜŞ EĞİŞİNİ GİRİNİZ" , -10.0,-1.0,-3.0,-0.1)
 st.sidebar.subheader("EŞ BÜTÜNLEŞME - VAR")
 var_lag = st.sidebar.slider("VaR GECİKME SAYISI / LAG ", 1,10,1 )
+st.sidebar.markdown("**SPREAD - Z_SCORE Girdileri**")
+spread_score = st.sidebar.slider("SPREAD - Z_SCORE", 1.0, 3.0, 2.0, 0.1)
 
 if bagımlı == bagımsız:
     st.warning("LÜTFEN AYNI GÖSTERGELERİ SEÇMEYİNİZ !!")
