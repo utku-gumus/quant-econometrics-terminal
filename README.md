@@ -43,7 +43,7 @@
 
 ## 📸 Terminal Preview / Ekran Görüntüleri
 
-> 🔴 **Live Interactive App / Canlı Uygulama:** [utku-quant-terminal.streamlit.app](https://utku-quant-terminal.streamlit.app)
+> 🔴 **Live Interactive App / Canlı Uygulama:** [utku-quant-terminal.streamlit.app](https://quant-econometrics-terminal.streamlit.app/)
 
 <!-- Ekran görüntülerini assets/ klasörüne yükledikten sonra aşağıdaki iki satırın başındaki ve sonundaki yorum işaretlerini kaldır:
 ![Logit & Probit Crash Probability](assets/logit_probit.png)
