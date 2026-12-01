@@ -6,3 +6,5 @@ statsmodels
 arch
 plotly
 scipy
+matplotlib
+seaborn
