@@ -1,0 +1,8 @@
+streamlit
+pandas
+numpy
+yfinance
+statsmodels
+arch
+plotly
+scipy
