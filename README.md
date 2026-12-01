@@ -1,37 +1,39 @@
+<div align="center">
+
 # 📊 Quantitative Econometrics & Volatility Terminal
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](CANLI-DEMO-LINKI)
-![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=flat-square&logo=python&logoColor=white)
-![Statsmodels](https://img.shields.io/badge/Statsmodels-Econometrics-0F172A?style=flat-square)
-![Arch](https://img.shields.io/badge/ARCH-Volatility-1E293B?style=flat-square)
+**Developed & Maintained by [Utku Gümüş](https://github.com/utku-gumus)**  
+*Economics Undergraduate | Quantitative Finance, Applied Econometrics & Financial Data Science*
 
-An interactive financial econometrics terminal built with **Streamlit, Statsmodels, Arch, and Plotly**. Designed for real-time time-series diagnostics, crash probability estimation, asymmetric volatility modeling, and regime-switching analysis across equities, indices, and crypto assets.
+<br/>
 
-*Streamlit, Statsmodels, Arch ve Plotly ile geliştirilmiş etkileşimli finansal ekonometri terminali. Hisse senedi, endeks ve kripto varlıklar üzerinde gerçek zamanlı zaman serisi teşhisi, çöküş olasılığı tahmini, asimetrik volatilite ve rejim değişimi analizleri sunar.*
+[![Live Terminal](https://img.shields.io/badge/🚀_Live_Terminal-Streamlit_App-FF4B4B?style=for-the-badge)](https://utku-quant-terminal.streamlit.app)
+[![GitHub](https://img.shields.io/badge/Author-Utku_Gümüş-181717?style=for-the-badge&logo=github)](https://github.com/utku-gumus)
+[![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Econometrics](https://img.shields.io/badge/Engine-Statsmodels_%7C_ARCH-0F172A?style=for-the-badge)](https://www.statsmodels.org/)
+
+<br/>
+
+**[🇬🇧 English](#-overview)**  •  **[🇹🇷 Türkçe](#-genel-bakış)**  •  **[🧠 Models](#-econometric-architecture)**  •  **[📸 Preview](#-terminal-preview)**  •  **[⚙️ Setup](#-local-installation)**
+
+</div>
 
 ---
 
-## 🚀 Key Modules / Temel Modüller
+## 🇬🇧 Overview
 
-| Tab | Econometric Models | Financial Application |
+**Quantitative Econometrics & Volatility Terminal** is an interactive, multi-asset financial research platform built by **Utku Gümüş**. Designed to bridge econometric theory with real-time market data (`yfinance`), the terminal automates stationarity diagnostics, tail-risk crash probability estimation, multivariate shock transmission, and regime-dependent volatility modeling through a dark-mode **Plotly & Streamlit** interface.
+
+## 🇹🇷 Genel Bakış
+
+**Utku Gümüş** tarafından geliştirilen bu terminal; ekonometri teorisini canlı piyasa verileriyle (`yfinance`) birleştiren etkileşimli bir kantitatif finans araştırma platformudur. Tek bir arayüz üzerinden varlıklar arası eşbütünleşme ilişkilerini, ertesi gün piyasa çöküş olasılıklarını, asimetrik volatilite kümelenmesini ve kriz/sakin piyasa rejimlerini gerçek zamanlı olarak modeller.
+
+---
+
+## 🧠 Econometric Architecture / Ekonometrik Mimari
+
+| Module / Sekme | Models & Statistical Tests | Financial Objective / Finansal Amaç |
 | :--- | :--- | :--- |
-| **1. Data & Relations** | Log-Returns, Rolling Statistics, Correlation | Asset dynamics and preliminary data diagnostics |
-| **2. Crash Probability** | **Logit & Probit** (Marginal Effects) | Next-day panic sell-off probability estimation |
-| **3. Cointegration & VAR** | **Engle-Granger**, Spread Z-Score, **VAR**, Granger Causality, **IRF** | Long-run equilibrium and shock transmission analysis |
-| **4. Volatility & Regimes** | **GARCH(1,1)**, **GJR-GARCH**, **EGARCH**, **Markov Switching** | Leverage effect testing and calm vs. stress regime detection |
-
----
-
-## 📸 Terminal Preview / Ekran Görüntüleri
-
-![LOGİT-PROBİT MODEL](assets/logit-probit-modelleme.png)
-
----
-
-## ⚙️ Local Installation / Kurulum
-
-```bash
-git clone [https://github.com/utku-gumus/quant-econometrics-terminal.git](https://github.com/utku-gumus/quant-econometrics-terminal.git)
-cd quant-econometrics-terminal
-pip install -r requirements.txt
-streamlit run app.py
+| **01. Econometric Relations** | Log-Returns, Rolling Volatility, Cross-Correlation | Analyzing return distributions, stylized facts, and inter-market dynamics |
+| **02. Logit & Probit** | Binary **Logit & Probit** (MLE, Marginal Effects $dy/dx$) | Estimating next-day sharp drawdown / panic sell-off probabilities |
+| **03. Cointegration & VAR** | **Engle-Granger**, Spread Z-Score, **VAR(
