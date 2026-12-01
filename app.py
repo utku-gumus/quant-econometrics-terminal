@@ -394,7 +394,7 @@ with tab4 :
     st.markdown("---")
 
     ms_model = MarkovRegression(
-        getiriler[bagımsız],
+        getiriler[bagımlı].squeeze(),
         k_regimes=2,
         trend="c",
         switching_variance=True
