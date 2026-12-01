@@ -36,4 +36,27 @@
 | :--- | :--- | :--- |
 | **01. Econometric Relations** | Log-Returns, Rolling Volatility, Cross-Correlation | Analyzing return distributions, stylized facts, and inter-market dynamics |
 | **02. Logit & Probit** | Binary **Logit & Probit** (MLE, Marginal Effects $dy/dx$) | Estimating next-day sharp drawdown / panic sell-off probabilities |
-| **03. Cointegration & VAR** | **Engle-Granger**, Spread Z-Score, **VAR(
+| **03. Cointegration & VAR** | **Engle-Granger**, Spread Z-Score, **VAR(p)**, Granger Causality, **IRF** | Testing long-run equilibrium and dynamic shock propagation between assets |
+| **04. GARCH & Markov** | **GARCH(1,1)**, **GJR-GARCH**, **EGARCH** (Student-t), **Markov Switching** | Measuring asymmetric leverage effects ($\gamma$) and detecting calm vs. crisis regimes |
+
+---
+
+## 📸 Terminal Preview / Ekran Görüntüleri
+
+> 🔴 **Live Interactive App / Canlı Uygulama:** [utku-quant-terminal.streamlit.app](https://utku-quant-terminal.streamlit.app)
+
+<!-- Ekran görüntülerini assets/ klasörüne yükledikten sonra aşağıdaki iki satırın başındaki ve sonundaki yorum işaretlerini kaldır:
+![Logit & Probit Crash Probability](assets/logit_probit.png)
+![GARCH & Markov Regime Switching](assets/garch_markov.png)
+-->
+
+---
+
+## 📂 Repository Structure / Proje Yapısı
+
+```text
+quant-econometrics-terminal/
+├── app.py               # Main Streamlit & Plotly quantitative terminal application
+├── requirements.txt     # Production dependencies (statsmodels, arch, yfinance, plotly)
+├── assets/              # Dashboard screenshots & visual previews
+└── README.md            # Bilingual documentation
